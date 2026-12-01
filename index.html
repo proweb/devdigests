@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Еженедельные рассылки по программированию</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --panel:#ffffff; --panel2:#eef1f6; --text:#1a1d23;
+    --muted:#5b6472; --accent:#2f6bff; --border:#e2e6ee;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5;
+  }
+  .wrap{max-width:860px; margin:0 auto; padding:40px 20px 80px;}
+  header h1{font-size:1.6rem; margin:0 0 6px; letter-spacing:.3px;}
+  header p{color:var(--muted); margin:0 0 28px; font-size:.95rem;}
+  section{margin-bottom:36px;}
+  h2{
+    font-size:1.05rem; color:var(--accent); margin:0 0 14px;
+    padding-bottom:8px; border-bottom:1px solid var(--border);
+    display:flex; align-items:center; gap:8px;
+  }
+  h2 .dot{font-size:.9em;}
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px;}
+  a.card{
+    display:block; background:var(--panel); border:1px solid var(--border);
+    border-radius:10px; padding:14px 16px; text-decoration:none; color:var(--text);
+    transition:border-color .15s, background .15s, transform .1s;
+  }
+  a.card:hover{background:var(--panel2); border-color:var(--accent); transform:translateY(-1px); box-shadow:0 4px 14px rgba(20,30,60,.08);}
+  .card .name{font-weight:600; font-size:.98rem; margin-bottom:3px;}
+  .card .desc{color:var(--muted); font-size:.83rem; margin-bottom:8px;}
+  .card .url{color:var(--accent); font-size:.8rem; word-break:break-all;}
+  .tag{
+    display:inline-block; font-size:.72rem; color:var(--accent);
+    border:1px solid var(--border); border-radius:20px; padding:1px 8px; margin-right:6px;
+  }
+  footer{color:var(--muted); font-size:.82rem; margin-top:48px; border-top:1px solid var(--border); padding-top:16px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Еженедельные рассылки по программированию</h1>
+    <p>Подборка из закладок: еженедельники, дайджесты и рассылки по языкам программирования и веб-разработке.</p>
+  </header>
+
+  <section>
+    <h2><span class="dot">▍</span>Python</h2>
+    <div class="grid">
+      <a class="card" href="https://pythondigest.ru/" target="_blank" rel="noopener">
+        <div class="name">Python Дайджест</div>
+        <div class="desc">Еженедельный дайджест новостей Python (русскоязычный)</div>
+        <div class="url">pythondigest.ru</div>
+      </a>
+      <a class="card" href="https://pycoders.com/latest" target="_blank" rel="noopener">
+        <div class="name">PyCoder's Weekly</div>
+        <div class="desc">Еженедельная рассылка о Python: статьи, проекты, новости</div>
+        <div class="url">pycoders.com/latest</div>
+      </a>
+      <a class="card" href="https://python.libhunt.com/newsletter/478" target="_blank" rel="noopener">
+        <div class="name">Awesome Python Weekly</div>
+        <div class="desc">Еженедельный выпуск от LibHunt по Python</div>
+        <div class="url">python.libhunt.com/newsletter/478</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="dot">▍</span>PHP</h2>
+    <div class="grid">
+      <a class="card" href="https://www.phpweekly.com/archive/latest.html" target="_blank" rel="noopener">
+        <div class="name">PHP Weekly</div>
+        <div class="desc">Новости, статьи и многое другое о PHP</div>
+        <div class="url">phpweekly.com</div>
+      </a>
+      <a class="card" href="https://php.libhunt.com/newsletter/archive" target="_blank" rel="noopener">
+        <div class="name">Awesome PHP Newsletter</div>
+        <div class="desc">Архив еженедельной рассылки по PHP от LibHunt</div>
+        <div class="url">php.libhunt.com/newsletter</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="dot">▍</span>JavaScript</h2>
+    <div class="grid">
+      <a class="card" href="https://javascriptweekly.com/latest" target="_blank" rel="noopener">
+        <div class="name">JavaScript Weekly</div>
+        <div class="desc">Еженедельная рассылка о новостях экосистемы JavaScript</div>
+        <div class="url">javascriptweekly.com/latest</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="dot">▍</span>Node.js</h2>
+    <div class="grid">
+      <a class="card" href="https://nodeweekly.com/issues" target="_blank" rel="noopener">
+        <div class="name">Node Weekly</div>
+        <div class="desc">Архив еженедельных выпусков о Node.js</div>
+        <div class="url">nodeweekly.com/issues</div>
+      </a>
+      <a class="card" href="https://nodejs.libhunt.com/newsletter" target="_blank" rel="noopener">
+        <div class="name">Node.js Weekly (LibHunt)</div>
+        <div class="desc">Еженедельный выпуск о Node.js от LibHunt</div>
+        <div class="url">nodejs.libhunt.com/newsletter</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="dot">▍</span>Go</h2>
+    <div class="grid">
+      <a class="card" href="https://golangweekly.com/latest" target="_blank" rel="noopener">
+        <div class="name">Golang Weekly</div>
+        <div class="desc">Еженедельная рассылка о Go</div>
+        <div class="url">golangweekly.com/latest</div>
+      </a>
+      <a class="card" href="https://go.libhunt.com/newsletter/archive" target="_blank" rel="noopener">
+        <div class="name">Awesome Go Weekly (LibHunt)</div>
+        <div class="desc">Архив еженедельной рассылки по Go от LibHunt</div>
+        <div class="url">go.libhunt.com/newsletter</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="dot">▍</span>React</h2>
+    <div class="grid">
+      <a class="card" href="https://reactdigest.net/digests" target="_blank" rel="noopener">
+        <div class="name">React Digest</div>
+        <div class="desc">Архив еженедельного дайджеста по React</div>
+        <div class="url">reactdigest.net/digests</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="dot">▍</span>SQL</h2>
+    <div class="grid">
+      <a class="card" href="https://postgresweekly.com/issues" target="_blank" rel="noopener">
+        <div class="name">Postgres Weekly</div>
+        <div class="desc">Еженедельная рассылка о PostgreSQL</div>
+        <div class="url">postgresweekly.com/issues</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="dot">▍</span>Web / разработка (без привязки к языку)</h2>
+    <div class="grid">
+      <a class="card" href="https://webtoolsweekly.com/archive" target="_blank" rel="noopener">
+        <div class="name">Web Tools Weekly</div>
+        <div class="desc">Еженедельник инструментов для фронтенд-разработчиков</div>
+        <div class="url">webtoolsweekly.com/archive</div>
+      </a>
+      <a class="card" href="https://webweekly.email/" target="_blank" rel="noopener">
+        <div class="name">Web Weekly</div>
+        <div class="desc">Дружелюбная рассылка по веб-разработке</div>
+        <div class="url">webweekly.email</div>
+      </a>
+      <a class="card" href="https://www.architecture-weekly.com/" target="_blank" rel="noopener">
+        <div class="name">Architecture Weekly</div>
+        <div class="desc">Еженедельник по софт-архитектуре (Substack)</div>
+        <div class="url">architecture-weekly.com</div>
+      </a>
+      <a class="card" href="https://frontendatscale.com/" target="_blank" rel="noopener">
+        <div class="name">Frontend at Scale</div>
+        <div class="desc">Рассылка о фронтенде на масштабе</div>
+        <div class="url">frontendatscale.com</div>
+      </a>
+      <a class="card" href="https://vscode.email/archive" target="_blank" rel="noopener">
+        <div class="name">VSCode.Email</div>
+        <div class="desc">Новости, советы и трюки для VS Code</div>
+        <div class="url">vscode.email/archive</div>
+      </a>
+      <a class="card" href="https://www.bretfisher.com/newsletter/" target="_blank" rel="noopener">
+        <div class="name">Cloud Native DevOps (Bret Fisher)</div>
+        <div class="desc">Еженедельник по DevOps и cloud-native</div>
+        <div class="url">bretfisher.com/newsletter</div>
+      </a>
+      <a class="card" href="https://read.highgrowthengineer.com/" target="_blank" rel="noopener">
+        <div class="name">High Growth Engineer</div>
+        <div class="desc">Рассылка о карьере инженера (Substack)</div>
+        <div class="url">read.highgrowthengineer.com</div>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    Собрано из закладок. Все ссылки открываются в новой вкладке.
+  </footer>
+</div>
+</body>
+</html>
